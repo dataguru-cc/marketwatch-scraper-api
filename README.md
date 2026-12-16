@@ -69,50 +69,81 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "equity_and_etf_data": {
-    "ticker_symbol": "string",
-    "company_name": "string",
-    "exchange": "string",
-    "real_time_price": 0.0,
-    "change_points": 0.0,
-    "change_percentage": 0.0,
-    "previous_close": 0.0,
-    "open": 0.0,
+    "ticker_symbol": "AAPL",
+    "company_name": "Apple Inc.",
+    "exchange": "NASDAQ",
+    "real_time_price": 331.44,
+    "change_points": -1.23,
+    "change_percentage": -0.37,
+    "previous_close": 332.67,
+    "open": 339.73,
     "bid_ask": {
-      "bid": 0.0,
-      "ask": 0.0,
-      "bid_size": 0,
-      "ask_size": 0
+      "bid": null,
+      "ask": null,
+      "bid_size": null,
+      "ask_size": null
     },
     "days_range": {
-      "low": 0.0,
-      "high": 0.0
+      "low": 331.28,
+      "high": 340.46
     },
     "fifty_two_week_range": {
-      "low": 0.0,
-      "high": 0.0
+      "low": 243.42,
+      "high": 360.83
     },
-    "volume": 0,
-    "average_volume": 0,
+    "volume": 46800000,
+    "average_volume": 42500000,
     "currency": "USD"
   },
   "extended_hours": {
-    "session": "string",
-    "price": 0.0,
-    "change_points": 0.0,
-    "change_percentage": 0.0
+    "session": "pre_market",
+    "price": 331.44,
+    "change_points": -1.23,
+    "change_percentage": -0.37
   },
-  "additional_quote_statistics": {},
+  "additional_quote_statistics": {
+    "market_cap": 4830000000000,
+    "shares_outstanding": 14530000000,
+    "public_float": 14510000000,
+    "beta": 1.13,
+    "rev_per_employee": 2867000,
+    "p_e_ratio": 37.07,
+    "eps": 8.97,
+    "yield": 0.32,
+    "dividend": 0.27,
+    "ex_dividend_date": "2026-11-12",
+    "short_interest": 164840000,
+    "of_float_shorted": 1.14
+  },
   "company_overview": {
-    "description": "string"
+    "description": "Apple, Inc. engages in the design, manufacture, and sale of smartphones, personal computers, tablets, wearables and accessories, and other varieties of related services. It operates through the following geographical segments: Americas, Europe, Greater China, Japan, and Rest of Asia Pacific. The Americas segment includes North and South America. The Europe segment consists of European countries…"
   },
-  "performance_overview": {},
+  "performance_overview": {
+    "5_day": -6.04,
+    "1_month": -5.47,
+    "3_month": 0.4,
+    "ytd": 22.37,
+    "1_year": 21.14
+  },
   "analyst_price_targets": {},
   "people_also_watch": [
     {
-      "ticker_symbol": "string",
-      "company_name": "string",
-      "change_percentage": 0.0,
-      "market_cap": 0
+      "ticker_symbol": "MSFT",
+      "company_name": "Microsoft Corp.",
+      "change_percentage": -2.66,
+      "market_cap": 3270000000000
+    },
+    {
+      "ticker_symbol": "GOOG",
+      "company_name": "Alphabet Inc. Cl C",
+      "change_percentage": -0.66,
+      "market_cap": 3260000000000
+    },
+    {
+      "ticker_symbol": "GOOGL",
+      "company_name": "Alphabet Inc. Cl A",
+      "change_percentage": -0.84,
+      "market_cap": 3240000000000
     }
   ],
   "_metadata": {
